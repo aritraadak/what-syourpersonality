@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's Your Personality Type?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Start Screen -->
+        <div id="startScreen" class="screen">
+            <h1 class="title glow">What's Your Personality Type?</h1>
+            <input type="text" id="userName" placeholder="Enter your name" class="nameInput">
+            <button id="startBtn" class="btn glowBtn">Start Quiz</button>
+        </div>
+
+        <!-- Question Screen -->
+        <div id="questionScreen" class="screen hidden">
+            <div class="questionBox glow">
+                <p id="questionText"></p>
+            </div>
+            <div class="options">
+                <button class="optionBtn glowBtn">Strongly Disagree</button>
+                <button class="optionBtn glowBtn">Disagree</button>
+                <button class="optionBtn glowBtn">Neutral</button>
+                <button class="optionBtn glowBtn">Agree</button>
+                <button class="optionBtn glowBtn">Strongly Agree</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="resultScreen" class="screen hidden">
+            <h1 id="personalityType" class="title glow"></h1>
+            <div id="aboutPerson" class="aboutPerson glowText"></div>
+            <button id="restartBtn" class="btn glowBtn">Restart Quiz</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

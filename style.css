@@ -1,0 +1,157 @@
+/* Reset & basic */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #000000, #111111);
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+}
+
+.screen.hidden {
+    display: none;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.nameInput {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+    width: 80%;
+    text-align: center;
+    background: #111;
+    color: #fff;
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+.btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.optionBtn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease, color 0.3s ease;
+    background: #111;
+    color: #0ff;
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+}
+
+.optionBtn:hover {
+    transform: scale(1.05);
+    background: #0ff;
+    color: #000;
+}
+
+.questionBox {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.aboutPerson {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    max-height: 60vh;
+    overflow-y: auto;
+    text-align: left;
+    font-size: 0.95rem;
+    box-shadow: 0 0 10px #0ff;
+}
+
+
+/* Glowing animations */
+
+.glow {
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+    animation: glowAnim 2s infinite alternate;
+}
+
+.glowBtn {
+    background: #111;
+    color: #0ff;
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+    animation: glowBtnAnim 2s infinite alternate;
+}
+
+
+/*.glowText {
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+}*/
+
+@keyframes glowAnim {
+    0% {
+        text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 15px #0ff;
+    }
+    100% {
+        text-shadow: 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff;
+    }
+}
+
+@keyframes glowBtnAnim {
+    0% {
+        box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 15px #0ff;
+    }
+    100% {
+        box-shadow: 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff;
+    }
+}
+
+
+/* Scrollbar for aboutPerson */
+
+.aboutPerson::-webkit-scrollbar {
+    width: 8px;
+}
+
+.aboutPerson::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.aboutPerson::-webkit-scrollbar-thumb {
+    background: #0ff;
+    border-radius: 10px;
+}
